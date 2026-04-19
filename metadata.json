@@ -1,0 +1,6 @@
+{
+  "name": "Paraboloid Volume Explorer",
+  "description": "Calculate the volume of elliptic paraboloids using the disk method and generate production-ready C++ code.",
+  "requestFramePermissions": [],
+  "majorCapabilities": []
+}
